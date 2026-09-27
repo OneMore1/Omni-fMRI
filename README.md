@@ -27,6 +27,8 @@
 
 </div>
 
+🚀 Welcome to our gallery **fMRI_atlas** for more models and dataset collections www.fmriatlas.com.
+
 ## Quick Start
 
 The fastest way to check the release is to run a synthetic, non-subject demo
